@@ -55,3 +55,6 @@ public class App {
     }
 }
   
+
+#OUTPUT
+    ![Image](https://github.com/user-attachments/assets/218ef479-7d77-42ec-8d06-4b528e66a4c9)
